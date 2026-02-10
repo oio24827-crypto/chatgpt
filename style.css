@@ -63,3 +63,10 @@ button {
 button:hover {
   background: #2f49af;
 }
+
+.hint {
+  margin-top: 0.85rem;
+  margin-bottom: 0;
+  font-size: 0.9rem;
+  color: #5b6781;
+}

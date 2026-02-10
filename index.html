@@ -3,15 +3,15 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Google 收尋引擎</title>
+    <title>Google 搜尋引擎</title>
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
     <main class="container">
-      <h1>Google 收尋引擎</h1>
+      <h1>Google 搜尋引擎</h1>
       <p>輸入關鍵字後，會使用 Google 開啟搜尋結果。</p>
 
-      <form id="search-form" class="search-form">
+      <form id="search-form" class="search-form" action="https://www.google.com/search" method="get" target="_blank" rel="noopener noreferrer">
         <input
           id="query"
           name="q"
@@ -22,6 +22,8 @@
         />
         <button type="submit">搜尋</button>
       </form>
+
+      <p class="hint">提示：按 Enter 也可以快速搜尋。</p>
     </main>
 
     <script src="script.js"></script>
